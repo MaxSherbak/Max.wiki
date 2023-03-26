@@ -1,0 +1,9 @@
+privet
+ya
+prizemlisya
+na
+zemliu
+dlya
+izucheniya
+pochvi
+zemli
